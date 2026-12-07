@@ -5,7 +5,7 @@ on:
   push:
     branches: [ main ]
     paths:
-      - '**.htm' # Only triggers if an HTML file is added or modified
+      - '**.html' # Only triggers if an HTML file is added or modified
 
 permissions:
   contents: read
